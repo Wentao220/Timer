@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计时器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 计时器卡片 -->
+        <div class="timer-card">
+            <!-- 标题 -->
+            <h1 class="title">计时器</h1>
+            
+            <!-- 时间显示区域 -->
+            <div class="time-display">
+                <span id="hours">00</span>
+                <span class="separator">:</span>
+                <span id="minutes">00</span>
+                <span class="separator">:</span>
+                <span id="seconds">00</span>
+                <span class="separator">.</span>
+                <span id="milliseconds">00</span>
+            </div>
+            
+            <!-- 控制按钮区域 -->
+            <div class="controls">
+                <!-- 开始/暂停按钮 -->
+                <button id="startPauseBtn" class="btn btn-primary">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path id="playIcon" d="M8 5v14l11-7L8 5z" fill="currentColor"/>
+                    </svg>
+                    <span id="btnText">开始</span>
+                </button>
+                
+                <!-- 重置按钮 -->
+                <button id="resetBtn" class="btn btn-secondary">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z" fill="currentColor"/>
+                    </svg>
+                    <span>重置</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 引入JavaScript文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
+
